@@ -7,7 +7,7 @@
 
 <!-- ANIMATED TYPING HEADER -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF88&secondaryColor=FF5500&center=true&vCenter=true&width=600&lines=Hi,+I'm+your_name+⚡;Full-Stack+Engineer+%7C+DevOps;Building+High-Octane+Software;Let's+build+something+fast+🏎️" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF88&secondaryColor=FF5500&center=true&vCenter=true&width=600&lines=Hi,+I'm+Sudhanshu Raj Barnwal+⚡;Full-Stack+Engineer+%7C+DevOps;Building+High-Octane+Software;Let's+build+something+fast+🏎️" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -42,17 +42,17 @@
 
 <div align="center">
   <!-- GITHUB STATS CARD (Tokyonight custom green/orange glow) -->
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&title_color=00FF88&text_color=E0E0E0&icon_color=FF5500&border_color=114227&bg_color=0B1310" height="185" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sudhanshurajbarnwal&show_icons=true&theme=tokyonight&title_color=00FF88&text_color=E0E0E0&icon_color=FF5500&border_color=114227&bg_color=0B1310" height="185" alt="GitHub Stats" />
   
   <!-- STREAK CARD -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&fire=FF5500&currStreakNum=00FF88&sideNums=00FF88&border=114227&background=0B1310" height="185" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sudhanshurajbarnwal&theme=tokyonight&fire=FF5500&currStreakNum=00FF88&sideNums=00FF88&border=114227&background=0B1310" height="185" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
   <!-- TOP LANGUAGES CARD -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&title_color=00FF88&text_color=E0E0E0&border_color=114227&bg_color=0B1310" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudhanshurajbarnwal&layout=compact&theme=tokyonight&title_color=00FF88&text_color=E0E0E0&border_color=114227&bg_color=0B1310" height="165" alt="Top Languages" />
 </div>
 
 ---
