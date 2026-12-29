@@ -44,8 +44,8 @@
 
 <div align="center">
   
-  <!-- GITHUB STATS CARD -->
-<img src="https://github-readme-stats.vercel.app/api?username=sudhanshurajbarnwal&show_icons=true&theme=tokyonight&title_color=00FF88&text_color=E0E0E0&icon_color=FF5500&border_color=114227&bg_color=0B1310&include_all_commits=true&count_private=true" height="185" alt="GitHub Stats" />
+ <!-- ALTERNATIVE STATS CARD (Fast & Reliable) -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sudhanshurajbarnwal&theme=tokyonight" height="185" alt="GitHub Stats" />
 
   
   <!-- STREAK CARD -->
