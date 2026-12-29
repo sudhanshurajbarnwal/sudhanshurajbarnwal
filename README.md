@@ -6,9 +6,11 @@
 <br/>
 
 <!-- ANIMATED TYPING HEADER -->
+<!-- ANIMATED TYPING HEADER -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF88&secondaryColor=FF5500&center=true&vCenter=true&width=600&lines=Hi,+I'm+Sudhanshu Raj Barnwal+⚡;Full-Stack+Engineer+%7C+DevOps;Building+High-Octane+Software;Let's+build+something+fast+🏎️" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Hi,+I'm+Sudhanshu+Raj+Barnwal+%E2%9A%A1;Full-Stack+Developer+%7C+Android+Dev;Building+High-Octane+Software;Let's+build+something+fast!" alt="Typing SVG" />
 </a>
+
 
 <p align="center">
   <samp>
